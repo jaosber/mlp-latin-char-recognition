@@ -1,0 +1,4 @@
+{
+    "python.pythonPath": "C:\\Users\\JaimeBV\\AppData\\Local\\Programs\\Python\\Python39\\python.exe",
+    "python.analysis.extraPaths": ["jpysocket", "C:\\Users\\JaimeBV\\AppData\\Local\\Programs\\Python\\Python39\\Lib\\site-packages\\jpysocket"]
+}
